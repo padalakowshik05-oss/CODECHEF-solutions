@@ -31,7 +31,7 @@ Explanation: No subarray with sum = 5 is present in arr[].
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-11T04:55:48.271Z  
+**Submitted:** 2026-12-11T15:47:17.650Z  
 
 ```java
 
