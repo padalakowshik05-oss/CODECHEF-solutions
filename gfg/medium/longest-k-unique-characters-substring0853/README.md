@@ -29,9 +29,9 @@ Explanation: The entire string "aabaaab" has exactly 2 unique characters 'a' and
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0.14 s  
+**Runtime:** 0.17 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-20T15:27:13.341Z  
+**Submitted:** 2026-12-20T15:30:19.582Z  
 
 ```java
 import java.util.*;
