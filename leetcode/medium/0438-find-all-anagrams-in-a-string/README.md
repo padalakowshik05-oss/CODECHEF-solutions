@@ -43,47 +43,39 @@ The substring with start index = 2 is "ab", which is an anagram of "ab".
 ## Solution
 
 **Language:** Java  
-**Runtime:** 4 ms (beats 99.72%)  
-**Memory:** 46.1 MB (beats 80.61%)  
-**Submitted:** 2026-12-20T14:55:37.189Z  
+**Runtime:** 3 ms (beats 100.00%)  
+**Memory:** 46.3 MB (beats 56.64%)  
+**Submitted:** 2026-12-20T15:03:58.193Z  
 
 ```java
+import java.util.*;
+
 class Solution {
     public List<Integer> findAnagrams(String s, String p) {
         List<Integer> ans = new ArrayList<>();
-
         int n = s.length();
         int m = p.length();
-
         if (m > n) return ans;
-
         int[] freq = new int[26];
-
-        for (char ch : p.toCharArray()) {
-            freq[ch - 'a']++;
+        for (char c : p.toCharArray()) {
+            freq[c - 'a']++;
         }
-
         int left = 0;
-
         for (int right = 0; right < n; right++) {
-            freq[s.charAt(right) - 'a']--;
-
+        freq[s.charAt(right) - 'a']--;
             if (right - left + 1 > m) {
                 freq[s.charAt(left) - 'a']++;
                 left++;
             }
-
             if (right - left + 1 == m) {
-                boolean valid = true;
-
+                boolean flag = true;
                 for (int i = 0; i < 26; i++) {
                     if (freq[i] != 0) {
-                        valid = false;
+                        flag = false;
                         break;
                     }
                 }
-
-                if (valid) {
+                if (flag) {
                     ans.add(left);
                 }
             }
@@ -92,7 +84,6 @@ class Solution {
         return ans;
     }
 }
-
 ```
 
 ---
