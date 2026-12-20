@@ -4,13 +4,11 @@ public class Solution {
         return atMostK(str, k) - atMostK(str, k - 1);
     }
     public static int atMostK(String s, int k) {
-        if (k == 0) return 0;
-        int n = s.length();
         int[] freq = new int[26];
         int left = 0;
         int distinct = 0;
         int ans = 0;
-        for (int right = 0; right < n; right++) {
+        for (int right = 0; right < s.length(); right++) {
             int ch = s.charAt(right) - 'a';
             if (freq[ch] == 0) distinct++;
             freq[ch]++;
