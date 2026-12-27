@@ -4,9 +4,9 @@
 
 ## Problem
 
-Given an integer  **x** and an array of integers,  **arr[]**. Find the length of the smallest subarray whose sum is strictly greater than  **x**.
+Given an integer **x** and an array of integers, **arr[]**. Find the length of the smallest subarray whose sum is strictly greater than **x**.
 
-If no such subarray exists, return  **0**.
+If no such subarray exists, return **0**.
 
  **Examples:** 
 
@@ -14,9 +14,7 @@ If no such subarray exists, return  **0**.
 Input: x = 51, arr[] = [1, 4, 45, 6, 0, 19]
 Output: 3
 Explanation: The smallest subarray with a sum greater than 51 is [4, 45, 6], whose sum is 55 and length is 3.
-```
-
-```
+``` ```
 Input: x = 100, arr[] = [1, 10, 5, 2, 7]
 Output: 0
 Explanation: No subarray has a sum greater than 100. Hence, the answer is 0.
@@ -25,9 +23,9 @@ Explanation: No subarray has a sum greater than 100. Hence, the answer is 0.
 ## Solution
 
 **Language:** Java  
-**Runtime:** N/A  
+**Runtime:** 0.22 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-11T05:07:09.298Z  
+**Submitted:** 2026-12-27T15:26:04.648Z  
 
 ```java
 
