@@ -39,40 +39,30 @@ Filter: Maximum odd element is 5.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0.25 s  
+**Runtime:** 0.26 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-30T08:43:13.839Z  
+**Submitted:** 2026-12-30T08:46:14.936Z  
 
 ```java
 class Solution {
     public double streamAverage(int[] arr) {
-        return java.util.Arrays.stream(arr)
-                .average()
-                .orElse(0.0);
+        return java.util.Arrays.stream(arr).average().orElse(0.0);
     }
 
     public int streamMin(int[] arr) {
-        return java.util.Arrays.stream(arr)
-                .min()
-                .orElse(0);
+        return java.util.Arrays.stream(arr).min().orElse(0);
     }
 
     public int streamMax(int[] arr) {
-        return java.util.Arrays.stream(arr)
-                .max()
-                .orElse(0);
+        return java.util.Arrays.stream(arr).max().orElse(0);
     }
 
     public int streamSum(int[] arr) {
-        return java.util.Arrays.stream(arr)
-                .sum();
+        return java.util.Arrays.stream(arr).sum();
     }
 
     public int streamFilter(int[] arr) {
-        return java.util.Arrays.stream(arr)
-                .filter(x -> x % 2 != 0)
-                .max()
-                .orElse(-1);
+        return java.util.Arrays.stream(arr).filter(x -> x % 2 != 0).max().orElse(-1);
     }
 }
 ```
